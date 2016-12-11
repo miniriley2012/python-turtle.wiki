@@ -1,2 +1,1 @@
-Welcome to the python-turtle wiki!  
-images
+Welcome to the python-turtle wiki!
